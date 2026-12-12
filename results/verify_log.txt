@@ -1,0 +1,13 @@
+mkdir -p build
+g++ -std=c++20 -O3 -Wall -Wextra -Isrc src/main.cpp src/nqueen.cpp -o build/nqueen
+./build/nqueen --verify
+[PASS] StandardBacktracking findAll(N=8): solutions=92, expected=92, transitions=2057, auxiliary_bytes=68
+[PASS] BitmaskBacktracking findAll(N=8): solutions=92, expected=92, transitions=2057, auxiliary_bytes=252
+[PASS] StandardBacktracking findAll(N=12): solutions=14200, expected=14200, transitions=856189, auxiliary_bytes=100
+[PASS] BitmaskBacktracking findAll(N=12): solutions=14200, expected=14200, transitions=856189, auxiliary_bytes=364
+[PASS] StandardBacktracking findOne(N=8): valid_solution=yes, transitions=114, auxiliary_bytes=68
+[PASS] BitmaskBacktracking findOne(N=8): valid_solution=yes, transitions=114, auxiliary_bytes=284
+[PASS] MinConflicts findOne(N=1): valid_solution=yes, transitions=0, auxiliary_bytes=24
+[PASS] MinConflicts findOne(N=1000): valid_solution=yes, transitions=519, auxiliary_bytes=31992
+[PASS] BitmaskBacktracking N=65: UNSUPPORTED
+Verification succeeded.

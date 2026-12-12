@@ -1,0 +1,6 @@
+]633;E;head -2 /etc/os-release;b097348e-c9ef-43f9-98be-9aa9aac1c23e]633;CPRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+Model name:                              AMD EPYC 7763 64-Core Processor
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       2.1Gi       287Mi        64Mi       5.8Gi       5.7Gi
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
